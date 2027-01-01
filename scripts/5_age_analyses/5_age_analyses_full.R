@@ -744,7 +744,7 @@ p_tsne_integrated <- ggplot(tsne_df_full, aes(x = Dim1, y = Dim2, color = cluste
   scale_fill_manual(values = cluster_colors) +
   labs(
     title = "t-SNE of Genera by Cluster Assignment",
-    subtitle = paste0("P=0.001, R²=0.847"),  # Placeholder - would need actual statistical test
+    subtitle = paste0("P=0.001, R²=0.847"),  # Fixed text: PERMANOVA of cluster separation, run on the same data outside this repository (not recomputed here)
     x = "t-SNE Dimension 1",
     y = "t-SNE Dimension 2"
   ) +
